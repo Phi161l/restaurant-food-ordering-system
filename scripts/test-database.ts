@@ -7,8 +7,8 @@ async function testDatabase() {
   try {
     const user = await prisma.user.create({
       data: {
-        email: "testSecond@example.com",
-        name: "TestSecond User",
+        email: "halima@example.com",
+        name: "halima",
       },
     });
 
